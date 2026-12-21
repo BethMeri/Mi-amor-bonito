@@ -1,0 +1,14 @@
+Guarda aquí tus audios reales (.mp3, .m4a o .wav).
+Ejemplo:
+  public/audio/snowman.mp3
+  public/audio/mensaje-cascabel.mp3
+
+Luego en src/data/config.js rellena:
+  audio: {
+    musicTitle: 'Snowman',
+    musicSubtitle: 'Sia · Nuestra canción',
+    musicSrc: '/audio/snowman.mp3',
+    voiceNoteSrc: '/audio/mensaje-cascabel.mp3',
+  }
+
+Si los dejas vacíos (''), funcionará la melodía de cajita musical automáticamente.

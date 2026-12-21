@@ -1,0 +1,11 @@
+Guarda aquí tus fotos reales (.jpg, .png o .webp).
+Ejemplo:
+  public/fotos/ene-1.jpg
+  public/fotos/ene-2.jpg
+  ...
+  public/fotos/dic-4.jpg
+
+Luego en src/data/config.js escribe:
+  src: '/fotos/ene-1.jpg'
+
+Nota: no escribas "public" en la ruta, Vite sirve automáticamente esta carpeta en la raíz "/".
