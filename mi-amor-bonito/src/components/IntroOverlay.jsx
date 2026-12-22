@@ -29,13 +29,13 @@ export default function IntroOverlay({ open, leaving, onUnwrap }) {
         </div>
 
         <span className="text-[11px] uppercase tracking-[0.24em] text-[#f6c96e] font-bold">
-          Feliz 23 y Feliz Navidad
+          Felices 2 añitos 2 meses y Feliz Navidad Adelantada mi amor bonito ugu
         </span>
         <h1 className="font-serif-title text-4xl sm:text-5xl font-semibold text-[#faf5eb] mt-2 leading-tight">
           Para {CONFIG.boyfriendName}
         </h1>
         <p className="text-sm text-[#faf5eb]/75 mt-2">
-          Un detallito especial para nuestra víspera de Nochebuena ✨
+          Un regalito especial por nuestro último mes del año y navidad 🎄✨
         </p>
 
         <button
@@ -44,7 +44,7 @@ export default function IntroOverlay({ open, leaving, onUnwrap }) {
           className="mt-8 inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-gradient-to-r from-[#f6c96e] via-[#fbe6ba] to-[#f6c96e] text-[#071024] font-bold text-sm sm:text-base shadow-[0_0_28px_rgba(246,201,110,0.5)] hover:scale-105 active:scale-95 transition-transform"
         >
           <Sparkles className="w-4 h-4" />
-          <span>Toca para abrir</span>
+          <span>Toca para abrir uwu</span>
         </button>
       </div>
     </div>

@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { ChevronLeft, ChevronRight, Heart, X } from 'lucide-react';
-import { CONFIG } from '../data/config';
 
 export default function MonthGalleryModal({
   selectedMonth,
@@ -12,6 +11,8 @@ export default function MonthGalleryModal({
   onClose,
   onChangeMonth,
 }) {
+  const totalPhotos = selectedMonth?.photos?.length || 4;
+
   useEffect(() => {
     if (!selectedMonth) return;
     const onKeyDown = (e) => {
@@ -19,17 +20,18 @@ export default function MonthGalleryModal({
         if (lightboxIdx !== null) setLightboxIdx(null);
         else onClose();
       } else if (lightboxIdx !== null) {
-        if (e.key === 'ArrowRight') setLightboxIdx((lightboxIdx + 1) % 4);
-        if (e.key === 'ArrowLeft') setLightboxIdx((lightboxIdx - 1 + 4) % 4);
+        if (e.key === 'ArrowRight') setLightboxIdx((lightboxIdx + 1) % totalPhotos);
+        if (e.key === 'ArrowLeft') setLightboxIdx((lightboxIdx - 1 + totalPhotos) % totalPhotos);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [selectedMonth, lightboxIdx, setLightboxIdx, onClose]);
+  }, [selectedMonth, lightboxIdx, setLightboxIdx, onClose, totalPhotos]);
 
   if (!selectedMonth) return null;
 
   const getSrc = (photo) => customPhotos[photo.id] || photo.src || '';
+  const activePhoto = lightboxIdx !== null ? selectedMonth.photos[lightboxIdx] : null;
 
   return (
     <>
@@ -70,7 +72,7 @@ export default function MonthGalleryModal({
                         >
                           <Heart className="w-6 h-6 sm:w-7 sm:h-7 text-[#faf5eb]/90 fill-[#faf5eb]/80 mb-1.5" />
                           <span className="text-[10px] sm:text-[11px] font-semibold tracking-wider text-[#f6c96e]">
-                            {selectedMonth.short.toUpperCase()} · {idx + 1}/4
+                            {selectedMonth.short.toUpperCase()} · {idx + 1}/{totalPhotos}
                           </span>
                         </div>
                       )}
@@ -108,8 +110,7 @@ export default function MonthGalleryModal({
                 {selectedMonth.story}
               </p>
               <div className="mt-5 pt-4 border-t border-[#f6c96e]/20 flex items-center justify-between text-xs text-[#fbe6ba]/75">
-                <span>{CONFIG.cityYearLabel}</span>
-                <span>Toca una foto para ampliarla ✨</span>
+                <span>Toca una foto para verla más de cerca :3✨</span>
               </div>
             </div>
           </div>
@@ -134,7 +135,7 @@ export default function MonthGalleryModal({
       </div>
 
       {/* Lightbox en pantalla completa */}
-      {lightboxIdx !== null && (
+      {activePhoto && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/90 backdrop-blur-md">
           <button
             type="button"
@@ -147,7 +148,7 @@ export default function MonthGalleryModal({
 
           <button
             type="button"
-            onClick={() => setLightboxIdx((lightboxIdx - 1 + 4) % 4)}
+            onClick={() => setLightboxIdx((lightboxIdx - 1 + totalPhotos) % totalPhotos)}
             className="absolute left-3 sm:left-8 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center"
             aria-label="Foto anterior"
           >
@@ -155,33 +156,33 @@ export default function MonthGalleryModal({
           </button>
 
           <div className="max-w-lg w-full bg-[#faf6ee] text-[#23201b] p-3 pb-5 rounded-xl shadow-2xl text-center">
-            {getSrc(selectedMonth.photos[lightboxIdx]) ? (
+            {getSrc(activePhoto) ? (
               <img
-                src={getSrc(selectedMonth.photos[lightboxIdx])}
-                alt={selectedMonth.photos[lightboxIdx].caption}
+                src={getSrc(activePhoto)}
+                alt={activePhoto.caption}
                 className="w-full max-h-[65vh] object-contain rounded"
               />
             ) : (
               <div
                 className="w-full aspect-square rounded flex flex-col items-center justify-center"
                 style={{
-                  background: `linear-gradient(135deg, ${selectedMonth.photos[lightboxIdx].grad[0]}, ${selectedMonth.photos[lightboxIdx].grad[1]})`,
+                  background: `linear-gradient(135deg, ${activePhoto.grad[0]}, ${activePhoto.grad[1]})`,
                 }}
               >
                 <Heart className="w-14 h-14 text-[#faf5eb] fill-[#faf5eb]/90 mb-3" />
                 <span className="text-sm font-bold tracking-widest text-[#f6c96e]">
-                  {selectedMonth.full.toUpperCase()} · {lightboxIdx + 1} / 4
+                  {selectedMonth.full.toUpperCase()} · {lightboxIdx + 1} / {totalPhotos}
                 </span>
               </div>
             )}
             <p className="font-script-cap text-3xl mt-3">
-              {selectedMonth.photos[lightboxIdx].caption}
+              {activePhoto.caption}
             </p>
           </div>
 
           <button
             type="button"
-            onClick={() => setLightboxIdx((lightboxIdx + 1) % 4)}
+            onClick={() => setLightboxIdx((lightboxIdx + 1) % totalPhotos)}
             className="absolute right-3 sm:right-8 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center"
             aria-label="Siguiente foto"
           >

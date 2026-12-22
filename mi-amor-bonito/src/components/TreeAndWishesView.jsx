@@ -1,4 +1,4 @@
-import { Bell, Check, Sparkles, X } from 'lucide-react';
+import { Check, Sparkles, X } from 'lucide-react';
 import { CONFIG, MONTHS_DATA } from '../data/config';
 import TabbyCat from './TabbyCat';
 
@@ -33,7 +33,7 @@ export default function TreeAndWishesView({
         <span className="italic text-[#f6c96e]">{CONFIG.boyfriendName}</span>
       </h1>
       <p className="mt-2 text-sm sm:text-base text-[#faf5eb]/78 max-w-xl">
-        Toca cada esfera para ver nuestras 4 fotos del mes, a Luna y Zoe o las estrellas de nuestros deseos 2027 en el cielo
+        Toca cada esfera para ver nuestras aventuras de este año!! :3
       </p>
 
       {/* Escenario integrado: Cielo de Deseos 2027 + Árbol + Michis */}
@@ -69,6 +69,30 @@ export default function TreeAndWishesView({
 
         {/* Árbol SVG + Luna y Zoe */}
         <div className="relative w-full max-w-[540px] mx-auto z-[5]">
+          {/* Cascabel dorado cerquita del árbol, completo y sin recortes */}
+          <button
+            type="button"
+            onClick={onOpenBell}
+            aria-label="Abrir cascabel dorado"
+            className="absolute top-4 left-8 sm:left-16 z-20 w-12 h-12 rounded-full glass-card border border-[#f6c96e]/50 flex items-center justify-center shadow-[0_8px_22px_rgba(0,0,0,0.45)] hover:scale-105 active:scale-95 transition-transform"
+          >
+            <span
+              className="absolute inset-0 rounded-full border border-[#f6c96e]/40 pointer-events-none"
+              style={{ animation: 'pulseRing 2.2s ease-out infinite' }}
+            />
+            <svg
+              viewBox="0 0 48 48"
+              className="w-7 h-7 overflow-visible"
+              style={{ animation: 'gentleSway 3s ease-in-out infinite', transformOrigin: '24px 8px' }}
+              aria-hidden="true"
+            >
+              <path d="M12,32 C12,18 16,12 24,12 C32,12 36,18 36,32 L40,37 L8,37 Z" fill="#f6c96e" stroke="#fff7df" strokeWidth="1.2" />
+              <circle cx="24" cy="39" r="4" fill="#9a6e1e" />
+              <path d="M19,12 C12,6 10,14 19,13 Z" fill="#c43b4d" />
+              <path d="M29,12 C36,6 38,14 29,13 Z" fill="#c43b4d" />
+            </svg>
+          </button>
+
           <svg viewBox="0 0 520 620" className="w-full h-auto drop-shadow-[0_24px_45px_rgba(0,0,0,0.5)] select-none">
             <defs>
               <linearGradient id="p1" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -129,19 +153,6 @@ export default function TreeAndWishesView({
               );
             })}
 
-            <g
-              className="cursor-pointer"
-              transform="translate(260, 422)"
-              style={{ animation: 'gentleSway 3s ease-in-out infinite', transformOrigin: '260px 422px' }}
-              onClick={onOpenBell}
-            >
-              <circle cx="0" cy="24" r="22" fill="none" stroke="#f6c96e" strokeWidth="1.5" style={{ animation: 'pulseRing 2.2s ease-out infinite', transformOrigin: '0px 24px' }} />
-              <path d="M-12,30 C-12,16 -8,10 0,10 C8,10 12,16 12,30 L16,35 L-16,35 Z" fill="url(#gGold)" stroke="#fff7df" strokeWidth="1" />
-              <circle cx="0" cy="36" r="4" fill="#9a6e1e" />
-              <path d="M-5,10 C-12,4 -14,12 -5,11 Z" fill="#c43b4d" />
-              <path d="M5,10 C12,4 14,12 5,11 Z" fill="#c43b4d" />
-            </g>
-
             <g transform="translate(36, 514)">
               <rect x="0" y="14" width="58" height="44" rx="5" fill="#9a2638" stroke="#f6c96e" strokeWidth="1" />
               <rect x="24" y="14" width="9" height="44" fill="url(#gGold)" />
@@ -183,7 +194,7 @@ export default function TreeAndWishesView({
               aria-label="Gatita Zoe"
             >
               <TabbyCat collarColor={CONFIG.cats.zoe.collarColor} mirror={true} idSuffix="tree-zoe" className="w-20 sm:w-24 h-auto drop-shadow-[0_10px_18px_rgba(0,0,0,0.45)]" />
-              <span className="mt-0.5 px-3 py-0.5 rounded-full text-[11px] font-bold bg-[#9fd0f0] text-[#0c233a] shadow-md group-hover:scale-105 transition-transform">
+              <span className="mt-0.5 px-3 py-0.5 rounded-full text-[11px] font-bold bg-[#e8a8be] text-[#2b1020] shadow-md group-hover:scale-105 transition-transform">
                 Zoe
               </span>
             </button>
@@ -222,14 +233,6 @@ export default function TreeAndWishesView({
           <Check className="w-3.5 h-3.5 text-[#f6c96e]" />
           {openedMonths.size} / 12 meses abiertos
         </span>
-        <button
-          type="button"
-          onClick={onOpenBell}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#f6c96e]/15 hover:bg-[#f6c96e]/25 border border-[#f6c96e]/40 text-[#fbe6ba] text-xs sm:text-sm font-semibold transition-colors"
-        >
-          <Bell className="w-3.5 h-3.5" />
-          <span>Cascabel dorado</span>
-        </button>
         <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-[#f6c96e]/30 text-xs sm:text-sm font-semibold text-[#fbe6ba]">
           <Sparkles className="w-3.5 h-3.5 text-[#f6c96e]" />
           {wishes.length} {wishes.length === 1 ? 'deseo' : 'deseos'} en el cielo
@@ -240,12 +243,12 @@ export default function TreeAndWishesView({
       <form onSubmit={onAddWish} className="glass-card w-full max-w-2xl mt-7 rounded-3xl p-5 sm:p-6 text-left space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <span className="text-[10px] uppercase tracking-[0.22em] text-[#f6c96e] font-bold">Nuestro cielo estrellado</span>
+            <span className="text-[10px] uppercase tracking-[0.22em] text-[#f6c96e] font-bold">Nuestro cielo estrellado ✨</span>
             <h2 className="font-serif-title text-2xl sm:text-3xl text-[#faf5eb] leading-tight">
               Deseos para el <span className="italic text-[#f6c96e]">2027</span>
             </h2>
           </div>
-          <p className="text-[11px] text-[#faf5eb]/65">Toca las estrellas alrededor del árbol ✨</p>
+          <p className="text-[11px] text-[#faf5eb]/65">Toca las estrellitas ugu ✨</p>
         </div>
 
         <textarea
@@ -254,7 +257,7 @@ export default function TreeAndWishesView({
           required
           value={wishText}
           onChange={(e) => setWishText(e.target.value)}
-          placeholder="Escribe un deseo o plan para nuestro 2027..."
+          placeholder="Escribe un deseo o plan para nuestro 2027 :3"
           className="w-full rounded-2xl bg-[#071024]/80 border border-[#f6c96e]/35 px-4 py-3 text-sm text-[#faf5eb] placeholder:text-[#faf5eb]/40 focus:outline-none focus:border-[#f6c96e] resize-none"
         />
 

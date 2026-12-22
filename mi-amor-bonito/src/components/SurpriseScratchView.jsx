@@ -58,7 +58,7 @@ export default function SurpriseScratchView({
     ctx.fillText('🎟️ Raspa aquí', w / 2, h / 2 - 4);
     ctx.font = `600 ${subSize}px "Plus Jakarta Sans", sans-serif`;
     ctx.fillStyle = 'rgba(59, 36, 6, 0.82)';
-    ctx.fillText(`para descubrir tu cupón del ${CONFIG.specialDay} ✨`, w / 2, h / 2 + titleSize * 0.95);
+    ctx.fillText(`para descubrir tus cupones :3💕`, w / 2, h / 2 + titleSize * 0.95);
 
     scratchRevealedRef.current = false;
     isScratchingRef.current = false;
@@ -74,7 +74,7 @@ export default function SurpriseScratchView({
     setScratchPercent(100);
     setScratchRevealed(true);
     burstConfetti(75);
-    showToast('¡Cupón desbloqueado! Vale por nuestro plan perfecto 🎟️');
+    showToast('¡Felicidades, descubriste tus cupones!🎟️');
   }, [burstConfetti, scratchRevealedRef, setScratchPercent, setScratchRevealed, showToast]);
 
   useEffect(() => {
@@ -136,12 +136,12 @@ export default function SurpriseScratchView({
   return (
     <section className="max-w-2xl mx-auto space-y-6">
       <div className="text-center">
-        <span className="text-xs uppercase tracking-[0.22em] text-[#f6c96e] font-bold">Solo para ti</span>
+        <span className="text-xs uppercase tracking-[0.22em] text-[#f6c96e] font-bold">Solo para ti ❤️</span>
         <h2 className="font-serif-title text-4xl sm:text-5xl font-semibold text-[#faf5eb] mt-1">
           Raspa y <span className="italic text-[#f6c96e]">descubre</span>
         </h2>
         <p className="text-sm text-[#faf5eb]/75 mt-1.5">
-          Frota la capa dorada con tu dedo o mouse para revelar tu cupón especial del {CONFIG.specialDay}.
+          Frota la capa dorada para revelar tus cupones especiales ugu
         </p>
       </div>
 
@@ -203,10 +203,10 @@ export default function SurpriseScratchView({
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs">
           <span className="text-[#faf5eb]/75 font-medium">
             {scratchRevealed
-              ? '¡Cupón descubierto! 🎟️'
+              ? '¡Cupones descubiertos! 🎟️'
               : scratchPercent > 0
               ? `${scratchPercent}% descubierto`
-              : 'Desliza sobre el dorado para raspar'}
+              : 'Desliza sobre lo dorado para raspar :D'}
           </span>
           <div className="flex items-center gap-2">
             {!scratchRevealed && (

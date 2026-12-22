@@ -1,66 +1,62 @@
-/* =========================================================================
-   CONFIGURACIÓN PERSONAL — EDITA AQUÍ TUS DATOS EN VS CODE ✨
-   ========================================================================= */
-
 export const CONFIG = {
   boyfriendName: 'mi Jandicito',
-  girlfriendName: 'Betzabeth',
+  girlfriendName: 'Beth',
   specialDay: '23',
-  dateLabel: '23 de Diciembre · Guayaquil',
+  dateLabel: '23 de Diciembre del 2026',
   cityYearLabel: 'Guayaquil · 2026',
   letterDateHeader: 'Guayaquil · 23 de Diciembre de 2026',
 
   // Opciones para firmar deseos 2027 (la primera se marca por defecto)
-  wishAuthors: ['Betzabeth', 'Jandicito'],
+  wishAuthors: ['Beth', 'Jan'],
   wishColors: ['#f6c96e', '#e8a8be', '#e09ff0', '#fff7df'],
 
   // Rutas reales dentro de public/audio/ (opcional)
   audio: {
     musicTitle: 'Snowman',
-    musicSubtitle: 'Sia · Nuestra canción',
-    musicSrc: '',     // Ej: '/audio/snowman.mp3'
+    musicSubtitle: 'Sia · Snowman',
+    musicSrc: '/audio/snowman.mp3',
     voiceNoteSrc: '', // Ej: '/audio/mensaje-cascabel.mp3'
   },
 
   // Cupón dorado escondido DENTRO del raspa y descubre
   coupon: {
-    eyebrow: 'Cupón Especial · 23 de Diciembre',
-    title: 'Vale por nuestro plan perfecto',
-    year: '2026',
+    eyebrow: 'Cupones Especiales para este 2027 :3',
+    title: 'Vale por nuevas aventuras juntitos uwu',
+    year: '2027',
     items: [
-      { icon: '🍖', text: 'Cena deliciosa en Eddy’s BBQ' },
-      { icon: '🕹️', text: 'Tarde de arcades y peluches' },
-      { icon: '🎬', text: 'Maratón de nuestras series' },
-      { icon: '🤗', text: 'Abrazos y besitos ilimitados' },
+      { icon: '🍖', text: 'A por muchas más comiditas deliciosas :p' },
+      { icon: '🕹️', text: 'Jugar más jueguitos juntitos y viciarnos en el billar jeje' },
+      { icon: '🎬', text: 'Ver más pelis, series y demás juntitos :3' },
+      { icon: '🤗', text: 'Más salidas, betitos y memetos ilimitados 💕' },
     ],
-    footer: 'Válido cuando tú quieras canjearlo · Con todo mi amor, Betzabeth ❤️',
+    footer: 'Válido cuando tú quieras canjearlos · Sin fecha de expiración · Con todo mi amor, Beth ugu ❤️',
   },
 
   // Mensaje secreto de la estrella dorada
   starMessage: {
-    title: 'Mi estrella favorita',
-    text: 'Brillas más que la estrella del árbol, mi Jandicito. Gracias por ser mi hogar y mi alegría este 2026.',
+    title: 'Estrellita :3',
+    text: 'Brillas más que la estrellita del árbol ugu, iluminas mi vida y me haces feli 💗',
   },
 
   // Mensajes de Luna y Zoe
   cats: {
     luna: {
       collarColor: '#e8a8be',
-      badge: 'Luna · La michi de Betzabeth',
+      badge: 'Luna · La michi de Beth',
       badgeClass: 'bg-[#e8a8be] text-[#2b1020]',
       icons: ['❤️', '🐾', '💗', '✨'],
       message:
-        '¡Miau! Soy Luna 🐾 Feliz 23, Jandicito. Gracias por hacer tan feliz a mi humana, por cuidarnos y por regalarnos un año tan bonito.',
+        '¡Miau! Soy Lunita 🐾 les deseo un feliz día, meow. Gracias por hacer tan feliz a mi humana, por siempre tomarme capturas viendo hacia arriba 😹 y defenderme cuando Beth me quiere retar, me encantaría conocerte algún dia, miau 😺',
     },
     zoe: {
       collarColor: '#ce98c9',
-      badge: 'Zoe · La michi de Jandy',
+      badge: 'Zoe · La michi de Jan',
       badgeClass: 'bg-[#ce98c9] text-[#2b1020]',
       icons: ['❤️', '🐾', '✨', '💫'],
       message:
-        '¡Miau! Soy Zoe 🐾 Feliz 23 y Feliz Navidad. Me encanta verlos reír juntos, que el 2027 les traiga mil abrazos, cafecitos y mucho amor.',
+        '¡Miau! Soy Zoe 🐾, gracias Jan por cuidarme, meow, ojalá algún día poder conocer a Beth 😸, al principio tenía miedo de entrar al cuarto, y ahora duermo encima tuyo, miau 😼, dame más comida, de esa que comes, es más llamativa que esa que viene en esas fundas raras meow😺',
     },
-  },  
+  },
 };
 
 /* =========================================================================
@@ -70,12 +66,12 @@ export const MONTHS_DATA = [
   {
     id: 0, short: 'Ene', full: 'Enero 2026', title: 'Empezar el año de tu mano', color: '#d44556',
     cx: 260, cy: 158, r: 17,
-    story: 'Arrancamos este 2026 con el corazón lleno de ilusión. Entre cafés en el Malecón, risas suaves y nuestro primer 23 del año, supe que cualquier mes contigo sería mi lugar favorito.',
+    story: 'Primeras fotitos del año, wiii ugu, ',
     photos: [
-      { id: 'ene-1', src: '', caption: 'Primer 23 del año', grad: ['#1e3a5f', '#8e2c3e'] },
-      { id: 'ene-2', src: '', caption: 'Cafecito en el Malecón', grad: ['#132d52', '#345e82'] },
-      { id: 'ene-3', src: '', caption: 'Nuestra primera foto', grad: ['#3b2038', '#a04258'] },
-      { id: 'ene-4', src: '', caption: 'Risas para empezar', grad: ['#1b3b36', '#427566'] },
+      { id: 'ene-1', src: '/fotos/Fotito1.jpeg', caption: '10/01/2026', grad: ['#1e3a5f', '#8e2c3e'] },
+      { id: 'ene-2', src: '/fotos/Fotito2.jpeg', caption: 'Cafecito en el Malecón', grad: ['#132d52', '#345e82'] },
+      { id: 'ene-3', src: '/fotos/Fotito3.jpeg', caption: '29/01/2026', grad: ['#3b2038', '#a04258'] },
+      { id: 'ene-4', src: '/fotos/Fotito4.jpeg', caption: '29/01/2026', grad: ['#1b3b36', '#427566'] },
     ],
   },
   {
@@ -83,10 +79,10 @@ export const MONTHS_DATA = [
     cx: 222, cy: 218, r: 17,
     story: 'Un mes chiquito pero lleno de amor. Tarde de pelis, nuestro pedido favorito y esos abrazos infinitos que hacen que todo lo demás desaparezca por un ratito.',
     photos: [
-      { id: 'feb-1', src: '', caption: 'San Valentín contigo', grad: ['#47213c', '#c86a7d'] },
-      { id: 'feb-2', src: '', caption: 'Nuestro pedido favorito', grad: ['#5c1e2e', '#b84b59'] },
-      { id: 'feb-3', src: '', caption: 'Abrazos infinitos', grad: ['#291d42', '#7a528c'] },
-      { id: 'feb-4', src: '', caption: 'Tarde de pelis', grad: ['#1b2b4a', '#526fa3'] },
+      { id: 'feb-1', src: '/fotos/Fotito5.jpeg', caption: 'San Valentín contigo', grad: ['#47213c', '#c86a7d'] },
+      { id: 'feb-2', src: '/fotos/Fotito6.jpeg', caption: 'Nuestro pedido favorito', grad: ['#5c1e2e', '#b84b59'] },
+      { id: 'feb-3', src: '/fotos/Fotito7.jpeg', caption: 'Abrazos infinitos', grad: ['#291d42', '#7a528c'] },
+      { id: 'feb-4', src: '/fotos/Fotito8.jpeg', caption: 'Tarde de pelis', grad: ['#1b2b4a', '#526fa3'] },
     ],
   },
   {
@@ -202,14 +198,14 @@ export const MONTHS_DATA = [
 ];
 
 export const LETTER_PARAGRAPHS = [
-  'Hoy celebramos un 23 más, justo cuando el aire ya huele a Nochebuena y las luces se encienden por toda la ciudad. Antes de que llegue Navidad, quise regalarte este rinconcito hecho con todo mi cariño para recordarte lo muchísimo que significas para mí.',
-  'Mirar atrás y recorrer cada mes de este 2026 en nuestro arbolito me llena el corazón. Desde las caminatas por el Malecón y los cafés en Guayaquil, las tardes deliciosas en Eddy’s BBQ, las risas en los arcades y los días de estudio apoyándonos, hasta nuestras noches favoritas viendo series juntos.',
-  'Incluso nuestras michis atigradas, Luna y Zoe, tienen su lugar aquí debajo del árbol porque son parte de esta historia tan bonita que construimos día a día. Contigo cada momento simple se transforma en mi recuerdo favorito.',
-  'Gracias por tu paciencia, por tus bromas, por tus abrazos que lo curan todo y por elegirme cada 23. Que esta Nochebuena te abrace con mucha paz y alegría, y que nuestro 2027 venga lleno de viajes, metas cumplidas y risas interminables.',
-  'Feliz 23 y Feliz Navidad, mi Jandicito.\nCon todo mi amor,\nBetzabeth',
+  'Hoy celebramos un 23 más juntitos, el último del año, y ya casi es Nochebuena, día donde se reciben los regalitos, y puedo decir que tú eres mi regalito en la vida, soy feliz de poder tenerte todos los días 💗, y quiero que así siga siendo este año que viene ugu. ',
+  'Todas las fotitos y videos que tenemos son parte de este 2026, y estarán ahí para recordar cada momento que hemos pasado 💕, hemos tenido muchas saliditas, comido en distintos lugares, que obvio no puede faltar Eddy’s jeje, los jueguitos que hemos jugado, ya sea pasarnos el Peak con ese mapa secreto D:, los mapaches y pasarnos por fin el de los bakrums, a su vez jugar billar (que siempre te gano jeje) o uno!, que cada que pierdes no me quieres dar betitos ugu, ver muchas pelis, series y la novela :D, hemos estado el uno para el otro dando lo mejor de nosotros para que lo nuestro perdure y tengamos una vida para poder pasarla juntitos 💗',
+  'Créeme que no me aburro de ti 💕, y no me canso de decírtelo, amo muchísimo pasar a tu lado y todo lo que hacemos, quiero que seas tú y solo tú, quiero tener siempre tus buenos días y tus buenas noches en llamada, que algún día serán en persona :3, nunca quiero perder los mit, hacer el wordle (maldito wordle JSJA) y muchas más cositas que hacemos, y quiero que sigan siendo más, como en algún momento hacer nuestro primer viaje juntitos ugu, eres mi niño engreído que quiero cuidar muto 💗',
+  'Gracias por soportarme, por hacerme reír, por tus abrazos, betitos y memetos ugu, ojalá haberte podido ver este último 23 ugu, pero que sepas que aquí estaré 💗, gracias por permitirme estar en tu vida, por estar aquí y no aburrirte de todo lo que tenemos ugu, quiero un 2027 a tu lado y muchos más añitos ✨ felices 2 añitos 2 meses ugu, vamos a por máaaas!!! 🥰😙',
+  'Feliz último 23 del año y Feliz Navidad adelantada mi Jandicito ugu\nCon amor,\nBeth 💗',
 ];
 
-export const WISHES_STORAGE_KEY = 'jandicito_deseos_2027_v2';
+export const WISHES_STORAGE_KEY = 'jandicito_deseos_2027_v2'; 
 
 export const SEED_WISHES = [
   {
@@ -218,7 +214,7 @@ export const SEED_WISHES = [
     color: '#f6c96e',
     x: 11,
     y: 26,
-    author: 'Betzabeth',
+    author: 'Beth',
     date: '23 Dic 2026',
   },
   {
@@ -227,7 +223,7 @@ export const SEED_WISHES = [
     color: '#e8a8be',
     x: 88,
     y: 22,
-    author: 'Betzabeth',
+    author: 'Beth',
     date: '23 Dic 2026',
   },
 ];

@@ -12,9 +12,9 @@ export default function LetterView({
   return (
     <section className="max-w-3xl mx-auto">
       <div className="text-center mb-6">
-        <span className="text-xs uppercase tracking-[0.22em] text-[#f6c96e] font-bold">Desde mi corazón</span>
+        <span className="text-xs uppercase tracking-[0.22em] text-[#f6c96e] font-bold">Desde mi corazoncito 💗</span>
         <h2 className="font-serif-title text-4xl sm:text-5xl font-semibold text-[#faf5eb] mt-1">
-          Mi carta del <span className="italic text-[#f6c96e]">{CONFIG.specialDay}</span>
+          Cartita para <span className="italic text-[#f6c96e]">mi niño engreído ugu</span>
         </h2>
       </div>
 
@@ -25,7 +25,7 @@ export default function LetterView({
           </div>
           <p className="font-serif-title italic text-2xl sm:text-3xl font-semibold">Para: {CONFIG.boyfriendName}</p>
           <p className="text-sm text-[#574537] mt-2 max-w-md mx-auto">
-            Antes de Nochebuena, abrí este sobre para guardar lo mucho que te amo y lo bonito que ha sido este año contigo.
+            Una cartita para mi amor bonito ugu, te amo muchísimo y gracias estar aquí y hacerme feli 💕
           </p>
           <button
             type="button"
@@ -33,7 +33,7 @@ export default function LetterView({
             className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#071024] text-[#fbe6ba] font-bold text-sm hover:scale-105 active:scale-95 transition-transform shadow-lg"
           >
             <Gift className="w-4 h-4 text-[#f6c96e]" />
-            <span>Abrir mi regalo del {CONFIG.specialDay}</span>
+            <span>Abrir mi cartita :3</span>
           </button>
         </div>
       ) : (
@@ -41,7 +41,7 @@ export default function LetterView({
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#f6c96e]/25 pb-4 mb-6">
             <div>
               <p className="text-[11px] uppercase tracking-[0.2em] text-[#f6c96e] font-bold">
-                {CONFIG.letterDateHeader}
+                {CONFIG.dateLabel}
               </p>
               <h3 className="font-serif-title text-3xl text-[#faf5eb] mt-0.5">
                 {CONFIG.boyfriendName.charAt(0).toUpperCase() + CONFIG.boyfriendName.slice(1)},
@@ -55,7 +55,7 @@ export default function LetterView({
                   className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-[#f6c96e]/20 border border-[#f6c96e]/35 text-xs text-[#fbe6ba] font-semibold"
                 >
                   <SkipForward className="w-3.5 h-3.5" />
-                  <span>Mostrar carta completa</span>
+                  <span>Mostrar cartita completa</span>
                 </button>
               )}
               <button
@@ -70,21 +70,24 @@ export default function LetterView({
           </div>
 
           <div className="space-y-4 text-sm sm:text-base leading-relaxed text-[#faf5eb]/90 min-h-[240px]">
-            {typedParagraphs.map((txt, idx) => (
-              <p
-                key={idx}
-                className={`whitespace-pre-line ${
-                  idx === LETTER_PARAGRAPHS.length - 1
-                    ? 'font-serif-title italic text-xl sm:text-2xl text-[#fbe6ba] pt-2'
-                    : ''
-                }`}
-              >
-                {txt}
-                {!typingDone && idx === typedParagraphs.length - 1 && (
-                  <span className="inline-block w-0.5 h-4 bg-[#f6c96e] ml-0.5 align-middle animate-pulse" />
-                )}
-              </p>
-            ))}
+            {typedParagraphs.map((txt, idx) => {
+              const isSignOff = idx === LETTER_PARAGRAPHS.length - 1;
+              return (
+                <p
+                  key={idx}
+                  className={`whitespace-pre-line ${
+                    isSignOff
+                      ? 'text-left font-serif-title italic text-xl sm:text-2xl text-[#fbe6ba] pt-2'
+                      : 'text-justify hyphens-none'
+                  }`}
+                >
+                  {txt}
+                  {!typingDone && idx === typedParagraphs.length - 1 && (
+                    <span className="inline-block w-0.5 h-4 bg-[#f6c96e] ml-0.5 align-middle animate-pulse" />
+                  )}
+                </p>
+              );
+            })}
           </div>
         </div>
       )}

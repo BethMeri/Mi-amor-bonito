@@ -1,9 +1,9 @@
 import { Gift, Mail, Trees } from 'lucide-react';
 
 const NAV_ITEMS = [
-  { key: 'arbol', label: 'Árbol y deseos', shortLabel: 'Árbol', icon: Trees },
-  { key: 'sorpresa', label: 'Sorpresa', shortLabel: 'Sorpresa', icon: Gift },
-  { key: 'carta', label: 'Carta del 23', shortLabel: 'Carta', icon: Mail },
+  { key: 'arbol', label: 'Arbolito y deseos :3', shortLabel: 'Árbol', icon: Trees },
+  { key: 'sorpresa', label: 'Sorpresita ugu', shortLabel: 'Sorpresa', icon: Gift },
+  { key: 'carta', label: 'Cartita uwu', shortLabel: 'Carta', icon: Mail },
 ];
 
 export default function BottomNav({ activeTab, onSelectTab }) {

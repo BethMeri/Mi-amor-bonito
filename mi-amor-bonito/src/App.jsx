@@ -36,7 +36,7 @@ export default function App() {
   // Deseos 2027 (respaldo local inicial + suscripción en tiempo real a Firestore)
   const [wishes, setWishes] = useState(() => wishService.load());
   const [wishText, setWishText] = useState('');
-  const [wishAuthor, setWishAuthor] = useState(CONFIG.wishAuthors[0] || 'Betzabeth');
+  const [wishAuthor, setWishAuthor] = useState(CONFIG.wishAuthors[0] || 'Beth');
   const [wishColor, setWishColor] = useState(CONFIG.wishColors[0] || '#f6c96e');
   const [selectedWish, setSelectedWish] = useState(null);
   const [shootingStarActive, setShootingStarActive] = useState(false);
@@ -67,7 +67,6 @@ export default function App() {
     musicLabel,
     startMusic,
     toggleMusic,
-    handleMusicUpload,
     setSilentDuck,
     ensureAudioCtx,
   } = useSnowmanAudio(showToast);
@@ -77,12 +76,10 @@ export default function App() {
       (liveWishes) => {
         setWishes(liveWishes);
       },
-      () => {
-        showToast('Mostrando deseos locales; revisa tu conexión a Firestore');
-      }
+      () => {}
     );
     return () => unsubscribe();
-  }, [showToast]);
+  }, []);
 
   const handleUnwrap = () => {
     startMusic();
@@ -145,14 +142,9 @@ export default function App() {
         }
         setSelectedWish(result.item);
         burstConfetti(40);
-        showToast(
-          result.synced
-            ? 'Tu deseo ya brilla en Firestore ✨'
-            : 'Guardado en local (revisa Firebase) ✨'
-        );
       } catch (err) {
         console.error(err);
-        showToast('No se pudo guardar en Firebase, revisa las reglas de Firestore');
+        showToast('No se pudo guardar el deseo, inténtalo de nuevo');
       }
     }, 850);
   };
@@ -167,7 +159,7 @@ export default function App() {
       showToast('Deseo eliminado ✨');
     } catch (err) {
       console.error(err);
-      showToast('No se pudo eliminar en Firebase');
+      showToast('No se pudo eliminar el deseo');
     }
   };
 
@@ -301,7 +293,6 @@ export default function App() {
         isMusicPlaying={isMusicPlaying}
         musicLabel={musicLabel}
         onToggle={toggleMusic}
-        onUpload={handleMusicUpload}
       />
 
       <MonthGalleryModal
