@@ -68,10 +68,10 @@ export const MONTHS_DATA = [
     cx: 260, cy: 158, r: 17,
     story: 'Primeras fotitos del año, wiii ugu, ',
     photos: [
-      { id: 'ene-1', src: '/fotos/Fotito1.jpeg', caption: '10/01/2026', grad: ['#1e3a5f', '#8e2c3e'] },
+      { id: 'ene-1', src: '/fotos/Fotito1.jpeg', caption: '10/01/2026 • Primera salidita', grad: ['#1e3a5f', '#8e2c3e'] },
       { id: 'ene-2', src: '/fotos/Fotito2.jpeg', caption: 'Cafecito en el Malecón', grad: ['#132d52', '#345e82'] },
-      { id: 'ene-3', src: '/fotos/Fotito3.jpeg', caption: '29/01/2026', grad: ['#3b2038', '#a04258'] },
-      { id: 'ene-4', src: '/fotos/Fotito4.jpeg', caption: '29/01/2026', grad: ['#1b3b36', '#427566'] },
+      { id: 'ene-3', src: '/fotos/Fotito3.jpeg', caption: '29/01/2026 • Mi cumple 🎊', grad: ['#3b2038', '#a04258'] },
+      { id: 'ene-4', src: '/fotos/Fotito4.jpeg', caption: '29/01/2026 • Alitaas en mi cumple ugu', grad: ['#1b3b36', '#427566'] },
     ],
   },
   {
@@ -90,10 +90,10 @@ export const MONTHS_DATA = [
     cx: 298, cy: 224, r: 17,
     story: 'Entre luces de colores, competencia sana en los arcades y heladito al salir, me encanta cómo convertimos cualquier tarde normal en una aventura inolvidable.',
     photos: [
-      { id: 'mar-1', src: '', caption: 'Tarde de arcades', grad: ['#16284f', '#2f5f73'] },
-      { id: 'mar-2', src: '', caption: 'Ganando peluchitos', grad: ['#3d2b18', '#b88430'] },
-      { id: 'mar-3', src: '', caption: 'Mi jugador favorito', grad: ['#1f2d52', '#5c4b8a'] },
-      { id: 'mar-4', src: '', caption: 'Helado al salir', grad: ['#203b45', '#4c828f'] },
+      { id: 'mar-1', src: '/fotos/Fotito9.jpeg', caption: 'Tarde de arcades', grad: ['#16284f', '#2f5f73'] },
+      { id: 'mar-2', src: '/fotos/Fotito10.jpeg', caption: 'Ganando peluchitos', grad: ['#3d2b18', '#b88430'] },
+      { id: 'mar-3', src: '/fotos/Fotito11.jpeg', caption: 'Mi jugador favorito', grad: ['#1f2d52', '#5c4b8a'] },
+      { id: 'mar-4', src: '/fotos/Fotito12.jpeg', caption: 'Helado al salir', grad: ['#203b45', '#4c828f'] },
     ],
   },
   {
@@ -101,10 +101,10 @@ export const MONTHS_DATA = [
     cx: 184, cy: 286, r: 18,
     story: 'Maratón de Friends, canguil recién hecho y nuestras michis Luna y Zoe acurrucadas. No hay plan más perfecto que descansar en paz contigo un 23 tranquilo.',
     photos: [
-      { id: 'abr-1', src: '', caption: 'Maratón de Friends', grad: ['#0f2544', '#376f92'] },
-      { id: 'abr-2', src: '', caption: 'Comiendo canguil', grad: ['#2e253d', '#6e588c'] },
-      { id: 'abr-3', src: '', caption: 'Luna y Zoe durmiendo', grad: ['#183440', '#457685'] },
-      { id: 'abr-4', src: '', caption: 'Un 23 tranquilo', grad: ['#1e2e4a', '#4d6f9e'] },
+      { id: 'abr-1', src: '/fotos/Fotito13.jpeg', caption: 'Maratón de Friends', grad: ['#0f2544', '#376f92'] },
+      { id: 'abr-2', src: '/fotos/Fotito14.jpeg', caption: 'Comiendo canguil', grad: ['#2e253d', '#6e588c'] },
+      { id: 'abr-3', src: '/fotos/Fotito15.jpeg', caption: 'Luna y Zoe durmiendo', grad: ['#183440', '#457685'] },
+      { id: 'abr-4', src: '/fotos/Fotito16.jpeg', caption: 'Un 23 tranquilo', grad: ['#1e2e4a', '#4d6f9e'] },
     ],
   },
   {
@@ -112,10 +112,10 @@ export const MONTHS_DATA = [
     cx: 262, cy: 284, r: 18,
     story: 'Incluso en los días pesados y de café de supervivencia, saber que somos equipo y celebrarnos cada logro chiquito hace todo mucho más ligero y bonito.',
     photos: [
-      { id: 'may-1', src: '', caption: 'Mi equipo favorito', grad: ['#0c2f26', '#2a7558'] },
-      { id: 'may-2', src: '', caption: 'Café de supervivencia', grad: ['#2e2118', '#735338'] },
-      { id: 'may-3', src: '', caption: 'Celebrando logros', grad: ['#15383e', '#3a7a78'] },
-      { id: 'may-4', src: '', caption: 'Siempre a mi lado', grad: ['#1f3a2e', '#4c8266'] },
+      { id: 'may-1', src: '/fotos/Fotito17.jpeg', caption: 'Mi equipo favorito', grad: ['#0c2f26', '#2a7558'] },
+      { id: 'may-2', src: '/fotos/Fotito18.jpeg', caption: 'Café de supervivencia', grad: ['#2e2118', '#735338'] },
+      { id: 'may-3', src: '/fotos/Fotito19.jpeg', caption: 'Celebrando logros', grad: ['#15383e', '#3a7a78'] },
+      { id: 'may-4', src: '/fotos/Fotito20.jpeg', caption: 'Siempre a mi lado', grad: ['#1f3a2e', '#4c8266'] },
     ],
   },
   {
@@ -123,10 +123,10 @@ export const MONTHS_DATA = [
     cx: 338, cy: 292, r: 18,
     story: 'Llegamos a mitad de año caminando bajo cielos dorados en nuestra Guayaquil. Entre fotos espontáneas y charlas eternas, cada atardecer brilló más a tu lado.',
     photos: [
-      { id: 'jun-1', src: '', caption: 'Caminata en el parque', grad: ['#153844', '#3e6e60'] },
-      { id: 'jun-2', src: '', caption: 'Cielo dorado', grad: ['#4a2d1b', '#c28540'] },
-      { id: 'jun-3', src: '', caption: 'Mitad de año juntos', grad: ['#1d2f4d', '#547399'] },
-      { id: 'jun-4', src: '', caption: 'Foto espontánea', grad: ['#332438', '#805773'] },
+      { id: 'jun-1', src: '/fotos/Fotito21.jpeg', caption: 'Caminata en el parque', grad: ['#153844', '#3e6e60'] },
+      { id: 'jun-2', src: '/fotos/Fotito22.jpeg', caption: 'Cielo dorado', grad: ['#4a2d1b', '#c28540'] },
+      { id: 'jun-3', src: '/fotos/Fotito23.jpeg', caption: 'Mitad de año juntos', grad: ['#1d2f4d', '#547399'] },
+      { id: 'jun-4', src: '/fotos/Fotito24.jpeg', caption: 'Foto espontánea', grad: ['#332438', '#805773'] },
     ],
   },
   {
@@ -134,10 +134,10 @@ export const MONTHS_DATA = [
     cx: 148, cy: 362, r: 18,
     story: 'Nuestro antojo favorito, risas que no paran, brisa juliana y postrecito compartido. Me encanta consentirnos y coleccionar sabores y momentos contigo.',
     photos: [
-      { id: 'jul-1', src: '', caption: 'Cena en Eddy’s BBQ', grad: ['#3c1623', '#96303d'] },
-      { id: 'jul-2', src: '', caption: 'Compartiendo risas', grad: ['#2e1d2f', '#734465'] },
-      { id: 'jul-3', src: '', caption: 'Brisa juliana', grad: ['#152c4a', '#35668f'] },
-      { id: 'jul-4', src: '', caption: 'Postrecito juntos', grad: ['#42261e', '#9c5c43'] },
+      { id: 'jul-1', src: '/fotos/Fotito25.jpeg', caption: 'Cena en Eddy’s BBQ', grad: ['#3c1623', '#96303d'] },
+      { id: 'jul-2', src: '/fotos/Fotito26.jpeg', caption: 'Compartiendo risas', grad: ['#2e1d2f', '#734465'] },
+      { id: 'jul-3', src: '/fotos/Fotito27.jpeg', caption: 'Brisa juliana', grad: ['#152c4a', '#35668f'] },
+      { id: 'jul-4', src: '/fotos/Fotito28.jpeg', caption: 'Postrecito juntos', grad: ['#42261e', '#9c5c43'] },
     ],
   },
   {
@@ -145,10 +145,10 @@ export const MONTHS_DATA = [
     cx: 222, cy: 372, r: 18,
     story: 'Salidas espontáneas, chistes internos que solo nosotros entendemos y la certeza de que mi sonrisa favorita siempre empieza cuando estás cerca.',
     photos: [
-      { id: 'ago-1', src: '', caption: 'Un 23 más juntos', grad: ['#261b47', '#5f4685'] },
-      { id: 'ago-2', src: '', caption: 'Salida espontánea', grad: ['#1c2c47', '#4a6894'] },
-      { id: 'ago-3', src: '', caption: 'Chistes internos', grad: ['#3b1f3b', '#874c78'] },
-      { id: 'ago-4', src: '', caption: 'Foto de los dos', grad: ['#1e3836', '#467d75'] },
+      { id: 'ago-1', src: '/fotos/Fotito29.jpeg', caption: 'Un 23 más juntos', grad: ['#261b47', '#5f4685'] },
+      { id: 'ago-2', src: '/fotos/Fotito30.jpeg', caption: 'Salida espontánea', grad: ['#1c2c47', '#4a6894'] },
+      { id: 'ago-3', src: '/fotos/Fotito31.jpeg', caption: 'Chistes internos', grad: ['#3b1f3b', '#874c78'] },
+      { id: 'ago-4', src: '/fotos/Fotito32.jpeg', caption: 'Foto de los dos', grad: ['#1e3836', '#467d75'] },
     ],
   },
   {
@@ -156,10 +156,10 @@ export const MONTHS_DATA = [
     cx: 300, cy: 366, r: 18,
     story: 'Cuando estamos juntos se siente como un mundo aparte. Gracias por escucharme siempre, por tu ternura y por esa sonrisa bonita que me enamora cada día más.',
     photos: [
-      { id: 'sep-1', src: '', caption: 'Nuestro mundo aparte', grad: ['#3b2c1a', '#8c6937'] },
-      { id: 'sep-2', src: '', caption: 'Paseo de tarde', grad: ['#173245', '#3d718f'] },
-      { id: 'sep-3', src: '', caption: 'Charla eterna', grad: ['#2e243d', '#6e5285'] },
-      { id: 'sep-4', src: '', caption: 'Tu sonrisa bonita', grad: ['#42232c', '#9c5162'] },
+      { id: 'sep-1', src: '/fotos/Fotito33.jpeg', caption: 'Nuestro mundo aparte', grad: ['#3b2c1a', '#8c6937'] },
+      { id: 'sep-2', src: '/fotos/Fotito34.jpeg', caption: 'Paseo de tarde', grad: ['#173245', '#3d718f'] },
+      { id: 'sep-3', src: '/fotos/Fotito35.jpeg', caption: 'Charla eterna', grad: ['#2e243d', '#6e5285'] },
+      { id: 'sep-4', src: '/fotos/Fotito36.jpeg', caption: 'Tu sonrisa bonita', grad: ['#42232c', '#9c5162'] },
     ],
   },
   {

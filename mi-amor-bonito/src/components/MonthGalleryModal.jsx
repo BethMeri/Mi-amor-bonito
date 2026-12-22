@@ -5,7 +5,6 @@ export default function MonthGalleryModal({
   selectedMonth,
   selectedMonthIdx,
   customPhotos,
-  onUploadPhoto,
   lightboxIdx,
   setLightboxIdx,
   onClose,
@@ -36,7 +35,7 @@ export default function MonthGalleryModal({
   return (
     <>
       <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
-        <div className="glass-card relative w-full max-w-5xl rounded-3xl p-5 sm:p-8 max-h-[90vh] overflow-y-auto">
+        <div className="glass-card relative w-full max-w-3xl rounded-3xl p-5 sm:p-8 max-h-[90vh] overflow-y-auto">
           <button
             type="button"
             onClick={onClose}
@@ -46,73 +45,49 @@ export default function MonthGalleryModal({
             <X className="w-5 h-5" />
           </button>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
-            {/* Izquierda: 4 Polaroids juntas (2×2) */}
-            <div className="lg:col-span-7 grid grid-cols-2 gap-3.5 sm:gap-4">
-              {selectedMonth.photos.map((ph, idx) => {
-                const src = getSrc(ph);
-                return (
-                  <div
-                    key={ph.id}
-                    className={`bg-[#faf6ee] text-[#23201b] p-2 pb-2.5 sm:p-2.5 sm:pb-3 rounded-lg shadow-xl transition-transform hover:scale-[1.03] ${
-                      idx % 2 === 0 ? '-rotate-1' : 'rotate-1'
-                    }`}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setLightboxIdx(idx)}
-                      className="block w-full aspect-square rounded-sm overflow-hidden relative focus:outline-none"
-                    >
-                      {src ? (
-                        <img src={src} alt={ph.caption} className="w-full h-full object-cover" />
-                      ) : (
-                        <div
-                          className="w-full h-full flex flex-col items-center justify-center p-2 text-center"
-                          style={{ background: `linear-gradient(135deg, ${ph.grad[0]}, ${ph.grad[1]})` }}
-                        >
-                          <Heart className="w-6 h-6 sm:w-7 sm:h-7 text-[#faf5eb]/90 fill-[#faf5eb]/80 mb-1.5" />
-                          <span className="text-[10px] sm:text-[11px] font-semibold tracking-wider text-[#f6c96e]">
-                            {selectedMonth.short.toUpperCase()} · {idx + 1}/{totalPhotos}
-                          </span>
-                        </div>
-                      )}
-                    </button>
-                    <div className="mt-2 flex items-center justify-between gap-1.5">
-                      <p className="font-script-cap text-base sm:text-lg leading-none truncate">{ph.caption}</p>
-                      <label className="shrink-0 text-[9px] sm:text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#071024]/10 hover:bg-[#071024]/20 cursor-pointer">
-                        Foto
-                        <input
-                          type="file"
-                          accept="image/*"
-                          className="hidden"
-                          onChange={(e) => {
-                            const f = e.target.files?.[0];
-                            if (f) onUploadPhoto(ph.id, URL.createObjectURL(f));
-                            e.target.value = '';
-                          }}
-                        />
-                      </label>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+          {/* Solo el mes centrado */}
+          <div className="text-center mb-5">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-[#f6c96e]/15 border border-[#f6c96e]/35 text-[#f6c96e] text-sm font-bold">
+              {selectedMonth.full}
+            </span>
+          </div>
 
-            {/* Derecha: Texto romántico del mes */}
-            <div className="lg:col-span-5 flex flex-col justify-center text-left lg:pl-2">
-              <span className="inline-block self-start px-3 py-1 rounded-full bg-[#f6c96e]/15 border border-[#f6c96e]/35 text-[#f6c96e] text-xs font-bold mb-3">
-                {selectedMonth.full}
-              </span>
-              <h3 className="font-serif-title text-3xl sm:text-4xl text-[#faf5eb] leading-tight">
-                {selectedMonth.title}
-              </h3>
-              <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#faf5eb]/85">
-                {selectedMonth.story}
-              </p>
-              <div className="mt-5 pt-4 border-t border-[#f6c96e]/20 flex items-center justify-between text-xs text-[#fbe6ba]/75">
-                <span>Toca una foto para verla más de cerca :3✨</span>
-              </div>
-            </div>
+          {/* 4 Polaroids juntas (2×2) centradas */}
+          <div className="grid grid-cols-2 gap-3.5 sm:gap-5 max-w-xl mx-auto">
+            {selectedMonth.photos.map((ph, idx) => {
+              const src = getSrc(ph);
+              return (
+                <div
+                  key={ph.id}
+                  className={`bg-[#faf6ee] text-[#23201b] p-2 pb-3 sm:p-2.5 sm:pb-3.5 rounded-lg shadow-xl transition-transform hover:scale-[1.03] ${
+                    idx % 2 === 0 ? '-rotate-1' : 'rotate-1'
+                  }`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIdx(idx)}
+                    className="block w-full aspect-square rounded-sm overflow-hidden relative focus:outline-none"
+                  >
+                    {src ? (
+                      <img src={src} alt={ph.caption} className="w-full h-full object-cover" />
+                    ) : (
+                      <div
+                        className="w-full h-full flex flex-col items-center justify-center p-2 text-center"
+                        style={{ background: `linear-gradient(135deg, ${ph.grad[0]}, ${ph.grad[1]})` }}
+                      >
+                        <Heart className="w-6 h-6 sm:w-7 sm:h-7 text-[#faf5eb]/90 fill-[#faf5eb]/80 mb-1.5" />
+                        <span className="text-[10px] sm:text-[11px] font-semibold tracking-wider text-[#f6c96e]">
+                          {selectedMonth.short.toUpperCase()} · {idx + 1}/{totalPhotos}
+                        </span>
+                      </div>
+                    )}
+                  </button>
+                  <p className="font-script-cap text-base sm:text-lg leading-none truncate mt-2 text-center">
+                    {ph.caption}
+                  </p>
+                </div>
+              );
+            })}
           </div>
 
           <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
