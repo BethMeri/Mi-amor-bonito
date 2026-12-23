@@ -15,7 +15,7 @@ export const CONFIG = {
     musicTitle: 'Snowman',
     musicSubtitle: 'Sia · Snowman',
     musicSrc: '/audio/snowman.mp3',
-    voiceNoteSrc: '', // Ej: '/audio/mensaje-cascabel.mp3'
+    voiceNoteSrc: '/audio/Teamo.mp3', 
   },
 
   // Cupón dorado escondido DENTRO del raspa y descubre
